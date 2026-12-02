@@ -1,0 +1,12 @@
+/.venv/
+/.venv-*/
+/sources/local/
+/papers/local/
+/results/local/
+__pycache__/
+*.py[cod]
+
+/EXECUTION_REPORT.md
+/dist/
+/results/m205/paired_velocity.csv
+/results/*/receipt.json
