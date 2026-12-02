@@ -15,3 +15,5 @@
 - **Mach 3 HMVE**。两组 NASA PIV 实验，在 21 个对齐测站比较两个径向带的速度均值。
 
 前三个图鉴案例的离线复算使用已归档的数据。研究工作流可执行原生 SU2，发布包包含完整研究求解的证据。CI 另运行 20 步的 SU2 冒烟用例来验收执行入口。实验支持范围、数据许可和复算命令见[英文说明](README.md)与[来源](SOURCES.md)。
+
+实验数据后处理与复算代码已纳入 [SWBLI Physics Bench 子目录](bench/README.md)，保留原始固定版本与[迁移来源](bench/IMPORT_PROVENANCE.md)。

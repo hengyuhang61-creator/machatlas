@@ -1,0 +1,158 @@
+{
+  "windows": 8208,
+  "groups": 27,
+  "wins_abs_integrated_bias": {
+    "SST-Vm": 6516,
+    "SA": 1692
+  },
+  "groups_with_width_3mm_flip": 26,
+  "matched_three_solver_windows": 2736,
+  "unanimous_three_solver_windows": 2359,
+  "integrated_bias_vs_deficit_disagreements": 4212,
+  "knot_mae_vs_abs_bias_disagreements": 447,
+  "max_piv_null_residual": 2.7755575615628914e-17,
+  "example_fixed_width_3mm": [
+    {
+      "station": 482.6,
+      "solver": "FUN3D",
+      "y_a": 1.5,
+      "y_b": 4.5,
+      "width": 3.0,
+      "n_piv": 12,
+      "b_sa": 0.09632670602892013,
+      "b_st": -0.059815842401479025,
+      "d_sa": -0.10416749584842444,
+      "d_st": 0.0020246649435898267,
+      "C_full": -0.10619216079201427,
+      "C_free": -0.10619216079201427,
+      "pref_B": "SST-Vm",
+      "pref_dD": "SST-Vm",
+      "algebra_exact": true,
+      "dbar": 0.15614254843039915,
+      "gsum": 0.036510863627441104,
+      "mae_sa": 0.09660550025631169,
+      "mae_sstvm": 0.06006022522657717,
+      "knot_bias_sa": 0.09660550025631169,
+      "knot_bias_sstvm": -0.06006022522657717,
+      "pref_knot_mae": "SST-Vm",
+      "pref_knot_abs_bias": "SST-Vm"
+    },
+    {
+      "station": 482.6,
+      "solver": "FUN3D",
+      "y_a": 12.0,
+      "y_b": 15.0,
+      "width": 3.0,
+      "n_piv": 12,
+      "b_sa": -0.007399789493782838,
+      "b_st": -0.007955286832830533,
+      "d_sa": -0.015773049795175464,
+      "d_st": -0.011968785404677607,
+      "C_full": -0.003804264390497858,
+      "C_free": -0.003804264390497858,
+      "pref_B": "SA",
+      "pref_dD": "SST-Vm",
+      "algebra_exact": true,
+      "dbar": 0.0005554973390476947,
+      "gsum": -0.01535507632661337,
+      "mae_sa": 0.007424582521313006,
+      "mae_sstvm": 0.007857604277874483,
+      "knot_bias_sa": -0.007424582521313006,
+      "knot_bias_sstvm": -0.007857604277874483,
+      "pref_knot_mae": "SA",
+      "pref_knot_abs_bias": "SA"
+    }
+  ],
+  "reference": {
+    "pressure_taps": 49,
+    "n_common_pressure_taps": 46,
+    "pressure_tap_support_mm": [
+      438.14965,
+      581.02405
+    ],
+    "pressure_interaction_range_mm": [
+      473,
+      501
+    ],
+    "n_interaction": 9,
+    "pressure_onset_5pct_mm": 473.0747,
+    "pressure_peak_x_mm": 498.4742,
+    "pressure_peak_p_over_pref": 2.306,
+    "oil_flow_sep_mm": 479.6,
+    "oil_flow_reat_mm": 488.4,
+    "oil_flow_reported_length_mm": 8.9,
+    "experiment_cf_curve": null
+  },
+  "piv_support": [
+    {
+      "station": 469.9,
+      "n": 79,
+      "first_y_mm": 0.6459586,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 476.25,
+      "n": 78,
+      "first_y_mm": 0.8921685,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 482.6,
+      "n": 79,
+      "first_y_mm": 0.6459586,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 488.95,
+      "n": 77,
+      "first_y_mm": 1.138378,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 495.3,
+      "n": 76,
+      "first_y_mm": 1.384588,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 508.0,
+      "n": 76,
+      "first_y_mm": 1.384588,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 520.7,
+      "n": 77,
+      "first_y_mm": 1.138378,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 533.4,
+      "n": 79,
+      "first_y_mm": 0.6459586,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 546.1,
+      "n": 79,
+      "first_y_mm": 0.6459586,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    },
+    {
+      "station": 558.8,
+      "n": 79,
+      "first_y_mm": 0.6459586,
+      "last_y_mm": 19.85031,
+      "median_dy_mm": 0.2462099999999996
+    }
+  ]
+}

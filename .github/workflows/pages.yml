@@ -2,6 +2,8 @@ name: Verify and deploy MachAtlas
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,12 +15,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - uses: actions/checkout@v4
-        with:
-          repository: hengyuhang61-creator/swbli-physics-bench
-          ref: d1f488778142859aff05bca5d766a7da4f9afa7d
-          path: bench
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -54,9 +50,11 @@ jobs:
           python audit_run.py runs/smoke --out runs/smoke/metrics.json
           python -c 'import json; m=json.load(open("runs/smoke/metrics.json")); assert m["done_iterations"] == 20 and m["valid_primitives"]'
       - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
         with:
           path: site
   deploy:
+    if: github.ref == 'refs/heads/main'
     needs: check
     runs-on: ubuntu-latest
     permissions:

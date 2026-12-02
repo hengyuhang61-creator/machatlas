@@ -24,19 +24,17 @@ An interactive atlas of three wind-tunnel shock–boundary-layer interaction cas
 
 ## Reproduce
 
-Use Python 3.13, Git and Node.js 24. From this checkout, run the following commands in an isolated Python environment. The second checkout pins the analysis and data hashes. `fetch` downloads source data from their original hosts. `run` performs offline post-processing.
+Use Python 3.13, Git and Node.js 24. From this checkout, run the following commands in an isolated Python environment. The [integrated SWBLI Physics Bench](bench/README.md) preserves the original analysis and data hashes from the [pinned upstream commit](https://github.com/hengyuhang61-creator/swbli-physics-bench/tree/d1f488778142859aff05bca5d766a7da4f9afa7d). See [import provenance](bench/IMPORT_PROVENANCE.md). `fetch` downloads source data from their original hosts. `run` performs offline post-processing.
 
 ```sh
-git clone https://github.com/hengyuhang61-creator/swbli-physics-bench.git
-git -C swbli-physics-bench checkout d1f488778142859aff05bca5d766a7da4f9afa7d
-python -m pip install -r swbli-physics-bench/requirements.txt
-cd swbli-physics-bench
+python -m pip install -r bench/requirements.txt
+cd bench
 python -m analysis fetch all
 python -m analysis run all
 python -m unittest discover -s tests -v
 cd ..
-python make_data.py swbli-physics-bench/results/local/replay
-python make_figures.py swbli-physics-bench
+python make_data.py bench/results/local/replay
+python make_figures.py bench
 node --test checks.test.mjs
 python -m http.server 8000 --directory site
 ```

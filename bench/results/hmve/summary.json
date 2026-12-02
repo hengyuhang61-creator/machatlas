@@ -1,0 +1,54 @@
+{
+  "mach_nominal": 3.0,
+  "cone_angle_deg": 16,
+  "conditions_from_tm_table1_and_2": {
+    "1": {
+      "mach": 3.003,
+      "re_d": 1008000.0,
+      "xi_table2_mm": 476.2
+    },
+    "2.25": {
+      "mach": 2.994,
+      "re_d": 2253000.0,
+      "xi_table2_mm": 476.0
+    }
+  },
+  "probe_stations": 21,
+  "sample_counts": {
+    "1": 1659,
+    "2.25": 1638
+  },
+  "bands_mm": [
+    [
+      1.5,
+      5.0
+    ],
+    [
+      8.0,
+      14.0
+    ]
+  ],
+  "same_archived_x_minus_xi_at_all_stations": true,
+  "max_abs_changes": [
+    {
+      "nominal_x_in": 17.75,
+      "probe_station": 9.0,
+      "y_lo_mm": 1.5,
+      "y_hi_mm": 5.0,
+      "low_re_band_mean": 0.6022917593222202,
+      "high_re_band_mean": 0.6366262430292652,
+      "low_minus_high": -0.03433448370704495
+    },
+    {
+      "nominal_x_in": 18.0,
+      "probe_station": 10.0,
+      "y_lo_mm": 8.0,
+      "y_hi_mm": 14.0,
+      "low_re_band_mean": 0.8795309548168132,
+      "high_re_band_mean": 0.8988422213193218,
+      "low_minus_high": -0.019311266502508584
+    }
+  ],
+  "matching_rans": null,
+  "experiment_cf_curve": null
+}
